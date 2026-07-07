@@ -37,12 +37,10 @@
        
 </div>
 </div>
-   <script>
+  <script>
         document.getElementById('login').addEventListener('submit', function(event) {
-            // Check if we are running on GitHub Pages (NOT local server)
             if (!window.location.hostname.includes('127.0.0.1') && !window.location.hostname.includes('localhost')) {
                 
-                // Stop the form from submitting to the Python URL route
                 event.preventDefault(); 
                 
                 var usernameInput = document.getElementById('USER_NAME').value;
@@ -51,7 +49,6 @@
                 var correctUser = "uday1234";
                 var correctPass = "uday@1234";
 
-                // Handle validation directly inside the web browser
                 if (usernameInput === correctUser && passwordInput === correctPass) {
                     window.location.href = "home page.html";
                 } else {
