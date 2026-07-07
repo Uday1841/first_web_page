@@ -19,8 +19,6 @@ app = Flask(__name__, template_folder='.', static_folder='.')
 UN = "uday1234"
 PW = "uday@1234"
 
-UN = "saikiran"
-PW = "sai@2329"
 
 # Route to catch static files like CSS and videos manually so they never 404
 @app.route('/<path:filename>')
