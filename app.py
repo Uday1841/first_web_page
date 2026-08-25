@@ -1,14 +1,14 @@
-# UN=uday1234
-# PW=uday@1234
-# while True:
-#     USER_NAME=UN
-#     if USER_NAME==UN:
-#         if PASSWORD==PW:
-#             Login
-#         else:
-#             print('PASSWORD ERROR')
-#     else:
-#         print('INVALID USER NAME ')
+UN=uday1234
+PW=uday@1234
+while True:
+    USER_NAME=UN
+    if USER_NAME==UN:
+        if PASSWORD==PW:
+            Login
+        else:
+            print('PASSWORD ERROR')
+    else:
+        print('INVALID USER NAME ')
 
 from flask import Flask, render_template, request, redirect, url_for, send_from_directory
 import os
